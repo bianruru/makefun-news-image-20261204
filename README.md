@@ -10,6 +10,9 @@ A newspaper front page that sums up Friday 4 December 2026 in one image:
 `WORLD NEWS — Friday 4 December 2026`, with **24 stories** — 16 main
 stories in a five-row grid plus an 8-item "IN BRIEF" strip. The page is
 drawn programmatically (Pillow), so every headline is crisp and legible.
+v3 refreshes the palette — a distinct colour per section, pale tinted
+row backgrounds, a navy IN BRIEF band and a gold masthead accent —
+while the stories and layout are unchanged.
 
 ### Lead story
 
@@ -89,7 +92,7 @@ Associated Press and Reuters wires, 4 December 2026.
 python3 main.py
 ```
 
-Writes the image to `/output/entry.png` (1024×1024 JPEG, 279,679 bytes).
+Writes the image to `/output/entry.png` (1024×1024 JPEG, 284,173 bytes).
 Deterministic and network-free: the program only decodes the image stored
 in this repository (`news-2026-12-04.jpg.b64`) and writes it out, so every
 run produces the exact same bytes. The image is stored base64-encoded so
